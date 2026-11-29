@@ -1,0 +1,29 @@
+{
+  "name": "christian-andersen-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static monochrome index portfolio with optional gaze navigation.",
+  "scripts": {
+    "dev": "node scripts/sync-mediapipe.mjs && vite",
+    "start": "npm run dev",
+    "build": "node scripts/sync-mediapipe.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "oxlint --deny-warnings src/",
+    "format": "oxfmt src/ vite.config.ts vitest.config.ts",
+    "format:check": "oxfmt --check src/ vite.config.ts vitest.config.ts",
+    "check": "npm run lint && npm run format:check && npm test && npm run build"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.2.3"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}

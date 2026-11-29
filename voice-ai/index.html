@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="voice-ai — a case study placeholder for a real-time voice debate system."
+    />
+    <title>voice-ai — Christian Andersen</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23fff' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='3' fill='%23fff'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#case-study">Skip to case study</a>
+
+    <div class="shell">
+      <header class="masthead">
+        <a class="identity" href="../" aria-label="Christian Andersen, home">
+          <span class="identity-name">CHRISTIAN ANDERSEN</span>
+          <span class="identity-sub">AI Engineering / Systems / Applied ML</span>
+        </a>
+
+        <nav class="controls" aria-label="Site controls">
+          <a class="control" href="../">← INDEX</a>
+          <a
+            class="control control-link"
+            href="https://github.com/Christian-Andersen"
+            target="_blank"
+            rel="noreferrer"
+          >
+            GITHUB ↗
+          </a>
+        </nav>
+      </header>
+
+      <main id="case-study" class="case-study" tabindex="-1">
+        <p class="eyebrow">01 / VOICE-AI</p>
+        <h1>Real-time voice debate on WebGPU.</h1>
+        <p class="lede">
+          A placeholder case study for a low-latency voice agent that listens, argues, and keeps
+          the conversational loop inside the browser.
+        </p>
+
+        <section>
+          <h2>THESIS</h2>
+          <p>
+            Voice interfaces feel different when the round trip is short enough to interrupt. The
+            interesting problem is not just transcription or generation; it is scheduling,
+            buffering, and knowing when to stop talking.
+          </p>
+        </section>
+
+        <section>
+          <h2>SYSTEM</h2>
+          <p>
+            Streaming audio capture, voice activity detection, local inference where possible, and
+            a small orchestration layer that can degrade gracefully when the network or GPU does
+            not cooperate.
+          </p>
+          <ul>
+            <li>WebGPU / WebAssembly inference experiments</li>
+            <li>Streaming ASR and turn detection</li>
+            <li>Latency budgets, jitter buffers, and barge-in</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>STATUS</h2>
+          <p>
+            Case study in progress. This page is a static placeholder; replace it with the real
+            write-up, diagrams, and benchmark numbers when they are ready.
+          </p>
+        </section>
+
+        <a class="back-link" href="../">← BACK TO INDEX</a>
+      </main>
+
+      <footer class="footer">
+        <p class="hint">Static page · no tracking · no backend.</p>
+        <p class="colophon">CHRISTIAN ANDERSEN / 01</p>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/voice-ai.ts"></script>
+  </body>
+</html>

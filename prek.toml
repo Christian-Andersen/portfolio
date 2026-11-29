@@ -1,0 +1,85 @@
+[[repos]]
+repo = "builtin"
+hooks = [
+  { id = "trailing-whitespace", args = [
+    "--markdown-linebreak-ext=md",
+  ] },
+  { id = "check-added-large-files" },
+  { id = "check-case-conflict" },
+  { id = "check-illegal-windows-names" },
+  { id = "end-of-file-fixer" },
+  { id = "requirements-txt-fixer" },
+  { id = "fix-byte-order-marker" },
+  { id = "forbid-new-submodules" },
+  { id = "check-json" },
+  { id = "check-json5" },
+  { id = "check-jsonc" },
+  { id = "pretty-format-json", args = [
+    "--autofix",
+    "--no-sort-keys",
+    "--no-ensure-ascii",
+  ] },
+  { id = "check-toml" },
+  { id = "check-vcs-permalinks" },
+  { id = "check-yaml", args = [
+    "--disallow-unknown-tags",
+  ] },
+  { id = "check-xml" },
+  { id = "mixed-line-ending", args = [
+    "--fix=lf",
+  ] },
+  { id = "check-symlinks" },
+  { id = "destroyed-symlinks" },
+  { id = "check-merge-conflict" },
+  { id = "detect-private-key" },
+  { id = "check-shebang-scripts-are-executable" },
+  { id = "check-executables-have-shebangs" },
+]
+
+[[repos]]
+repo = "local"
+
+[[repos.hooks]]
+id = "oxlint"
+name = "oxlint"
+language = "system"
+pass_filenames = false
+entry = "npx --no-install oxlint --fix --deny-warnings src/"
+
+[[repos.hooks]]
+id = "oxfmt"
+name = "oxfmt"
+language = "system"
+pass_filenames = false
+entry = "npx --no-install oxfmt src/"
+
+[[repos.hooks]]
+id = "tsc"
+name = "tsc"
+language = "system"
+pass_filenames = false
+entry = "npx --no-install tsc --noEmit"
+
+[[repos.hooks]]
+id = "build"
+name = "build"
+language = "system"
+pass_filenames = false
+groups = ["slow"]
+entry = "npm run build"
+
+[[repos.hooks]]
+id = "audit"
+name = "audit"
+language = "system"
+pass_filenames = false
+groups = ["slow"]
+entry = "npm audit"
+
+[[repos.hooks]]
+id = "test"
+name = "test"
+language = "system"
+pass_filenames = false
+groups = ["slow"]
+entry = "npm test"
